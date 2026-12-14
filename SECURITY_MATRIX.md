@@ -1,6 +1,6 @@
 # Security & Zero-Egress Compliance Matrix
 
-This document summarizes the security posture of all 8 Atlassian Forge apps published by **Fuurinkazan Labs** (`Fuurinkazan Co., Ltd.`, Osaka, Japan) to accelerate enterprise InfoSec, SOC2, ISO27001, HIPAA, and J-SOX vendor reviews.
+This document summarizes the security posture of all 9 Atlassian Forge apps published by **Fuurinkazan Labs** (`FURINKAZAN CO., LTD.`, Osaka, Japan) to accelerate enterprise InfoSec, SOC2, ISO27001, ISO20000, HIPAA, and J-SOX vendor reviews.
 
 ## Zero-Egress Verification Matrix
 
@@ -10,6 +10,7 @@ This document summarizes the security posture of all 8 Atlassian Forge apps publ
 | SLA & Escalation Radar | Jira Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Optional user-clicked escalation comments (`write:jira-work`) | Yes |
 | Approval & Change Gate | Jira Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Optional user-clicked approval receipts (`write:jira-work`) | Yes |
 | Sprint Capacity & Burnout Guard | Jira Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:jira-work`) | Yes |
+| Incident Postmortem & RCA Hub | Jira Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Optional user-clicked postmortem receipts (`write:jira-work`) | Yes |
 | DocVerify | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
 | ReadConfirm | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
 | Glossary & Acronym Hub | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
