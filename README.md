@@ -1,6 +1,6 @@
 # Fuurinkazan Labs — Enterprise Atlassian Forge App Suite (Jira & Confluence Cloud)
 
-[![Runs on Atlassian](https://img.shields.io/badge/Runs_on_Atlassian-8%2F9_Zero_Egress-36B37E?style=flat-square)](https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html)
+[![Runs on Atlassian](https://img.shields.io/badge/Runs_on_Atlassian-9%2F10_Zero_Egress-36B37E?style=flat-square)](https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html)
 [![Platform](https://img.shields.io/badge/Atlassian_Forge-Node.js_24_%7C_UI_Kit_Native-0052CC?style=flat-square)](https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html)
 [![Rovo AI](https://img.shields.io/badge/Atlassian_Rovo-Agents_%2B_MCP-6554C0?style=flat-square)](https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html)
 [![Free Tier](https://img.shields.io/badge/Pricing-Free_for_1--10_Users-00875A?style=flat-square)](https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html)
@@ -17,7 +17,7 @@ Most enterprise InfoSec reviews stall when a Marketplace app routes Jira issues 
 
 ---
 
-## Complete 9-App Portfolio
+## Complete 10-App Portfolio (6 Jira Cloud + 4 Confluence Cloud)
 
 | # | App Name | Product | Architecture | Starting Paid Tier (11–100 users) | Free Tier | Docs & Security |
 |---|---|---|---|---|---|---|
@@ -29,7 +29,8 @@ Most enterprise InfoSec reviews stall when a Marketplace app routes Jira issues 
 | 6 | **DocVerify** — Stale Page & Compliance Audit | Confluence Cloud | **Runs on Atlassian** (Zero Egress) | `$1.50/user/mo` | 1–10 users Free | [Docs & Privacy](https://yuminagaoten925-arch.github.io/jp-craft-apps/docverify.html) |
 | 7 | **ReadConfirm** — Policy & SOP Read-Receipts | Confluence Cloud | **Runs on Atlassian** (Zero Egress) | `$1.75/user/mo` | 1–10 users Free | [Docs & Privacy](https://yuminagaoten925-arch.github.io/jp-craft-apps/readconfirm.html) |
 | 8 | **Glossary & Acronym Hub for Confluence** | Confluence Cloud | **Runs on Atlassian** (Zero Egress) | `$1.25/user/mo` | 1–10 users Free | [Docs & Privacy](https://yuminagaoten925-arch.github.io/jp-craft-apps/glossary-hub.html) |
-| 9 | **ReguRadar Compliance Intel** | Jira Cloud | Public Regulatory Feeds (openFDA / ClinicalTrials.gov v2 / SEC EDGAR) | `$1.50/user/mo` | 1–10 users Free | [Docs & Support](https://yuminagaoten925-arch.github.io/jp-craft-apps/reguradar.html) |
+| 9 | **Decision & ADR Log for Confluence** | Confluence Cloud | **Runs on Atlassian** (Zero Egress) | `$1.75/user/mo` | 1–10 users Free | [Docs & Privacy](https://yuminagaoten925-arch.github.io/jp-craft-apps/decision-adr.html) |
+| 10 | **ReguRadar Compliance Intel** | Jira Cloud | Public Regulatory Feeds (openFDA / ClinicalTrials.gov v2 / SEC EDGAR) | `$1.50/user/mo` | 1–10 users Free | [Docs & Support](https://yuminagaoten925-arch.github.io/jp-craft-apps/reguradar.html) |
 
 ---
 

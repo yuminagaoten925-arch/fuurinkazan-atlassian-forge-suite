@@ -1,6 +1,6 @@
 # Security & Zero-Egress Compliance Matrix
 
-This document summarizes the security posture of all 9 Atlassian Forge apps published by **Fuurinkazan Labs** (`FURINKAZAN CO., LTD.`, Osaka, Japan) to accelerate enterprise InfoSec, SOC2, ISO27001, ISO20000, HIPAA, and J-SOX vendor reviews.
+This document summarizes the security posture of all 10 Atlassian Forge apps published by **Fuurinkazan Labs** (`FURINKAZAN CO., LTD.`, Osaka, Japan) to accelerate enterprise InfoSec, SOC2, ISO27001, ISO20000, HIPAA, and J-SOX vendor reviews.
 
 ## Zero-Egress Verification Matrix
 
@@ -14,6 +14,7 @@ This document summarizes the security posture of all 9 Atlassian Forge apps publ
 | DocVerify | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
 | ReadConfirm | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
 | Glossary & Acronym Hub | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
+| Decision & ADR Log | Confluence Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | **0 (None)** | Read-only (`read:page:confluence`, `read:space:confluence`) | Yes |
 | ReguRadar Compliance Intel | Jira Cloud | Forge `nodejs24.x` (`arm64`) | `@forge/kvs` | `api.fda.gov`, `clinicaltrials.gov`, `data.sec.gov` (public government APIs only) | User-triggered Jira task creation (`write:jira-work`) | N/A (Public RegTech APIs) |
 
 ## Data Residency & Sub-Processors
