@@ -13,7 +13,7 @@
 
 ## Why Zero-Egress (`Runs on Atlassian`) Matters
 
-Most enterprise InfoSec reviews stall when a Marketplace app routes Jira issues or Confluence pages through third-party AWS/GCP servers. **7 of our 8 Forge apps omit `permissions.external` completely**—meaning **zero external domains, zero off-platform databases, and zero data leaving Atlassian Cloud**. Every calculation, compliance CSV export, snapshot, and Rovo AI action executes natively on Atlassian Forge (`nodejs24.x` / `arm64` / `@forge/kvs` / `@forge/react` UI Kit).
+Most enterprise InfoSec reviews stall when a Marketplace app routes Jira issues or Confluence pages through third-party AWS/GCP servers. **10 of our 11 Forge apps omit `permissions.external` completely**—meaning **zero external domains, zero off-platform databases, and zero data leaving Atlassian Cloud**. Every calculation, compliance CSV export, snapshot, and Rovo AI action executes natively on Atlassian Forge (`nodejs24.x` / `arm64` / `@forge/kvs` / `@forge/react` UI Kit).
 
 ---
 
@@ -48,7 +48,7 @@ flowchart LR
   Actions --> KVS
 ```
 
-- **Zero External Network Calls (Apps #1–#7)**: No `permissions.external.fetch` declarations; 100% eligible for Atlassian's **Runs on Atlassian** badge.
+- **Zero External Network Calls (Apps #1–#10)**: No `permissions.external.fetch` declarations; 100% eligible for Atlassian's **Runs on Atlassian** badge.
 - **Least-Privilege OAuth Scopes**: Apps request only the minimal Jira (`read:jira-work`, plus `write:jira-work` only where audit comments are explicitly triggered) or Confluence (`read:page:confluence`, `read:space:confluence`) scopes plus `storage:app`.
 - **Enterprise Audit Exports**: Built-in CSV & Markdown exports engineered for **SOC2 Type II**, **ISO/IEC 27001**, **ISO 20000**, **HIPAA**, and **J-SOX** IT General Controls (ITGC).
 - **Bilingual English & Japanese (EN/JA)**: Every governance report, compliance brief, and glossary view supports both global English teams and Japanese corporate subsidiaries.
@@ -58,16 +58,17 @@ flowchart LR
 
 ## Technical Deep Dive
 
-Read our engineering article on building zero-egress Atlassian Forge apps on Dev.to:
-- [How We Built Zero-Egress "Runs on Atlassian" Forge Apps for Jira & Confluence](https://dev.to/yuminagaoten925arch/how-we-built-6-zero-egress-runs-on-atlassian-forge-apps-for-jira-confluence-p71)
+Read our engineering deep dives on building zero-egress Atlassian Forge apps:
+- English (Dev.to): [How We Built Zero-Egress "Runs on Atlassian" Forge Apps for Jira & Confluence](https://dev.to/yuminagaoten925arch/how-we-built-6-zero-egress-runs-on-atlassian-forge-apps-for-jira-confluence-p71)
+- Japanese (Zenn): [J-SOX / 情シス審査を一発通過する完全ゼロ外部通信 Atlassian Forge 設計](https://zenn.dev/jp_craft_apps/articles/415881b24cf235)
 
 ---
 
-## Companion Shopify Japan Suite
+## Companion Suites by FURINKAZAN CO., LTD. (`風林火山株式会社`)
 
-Fuurinkazan Co., Ltd. also operates **JP Craft Apps**, a 6-app native Shopify Japan localization suite:
-- Portal: https://yuminagaoten925-arch.github.io/jp-craft-apps/
-- Corporate B2B Implementation Services (Japan): https://yuminagaoten925-arch.github.io/jp-craft-apps/services.html
+- **Shopify App Store (LIVE)**: [Noshi Studio JP：のし・熨斗・水引](https://apps.shopify.com/noshi-studio-jp?locale=ja) · [JP Craft Apps 6-App Portal](https://yuminagaoten925-arch.github.io/jp-craft-apps/)
+- **Apify Store (14 Live MCP Data APIs)**: [apify.com/jp-data](https://apify.com/jp-data) · [GitHub MCP Showcase](https://github.com/yuminagaoten925-arch/japan-global-mcp-data-apis)
+- **Corporate B2B Implementation Services (Japan, 100% Async Chat)**: https://yuminagaoten925-arch.github.io/jp-craft-apps/services.html
 
 ---
 
